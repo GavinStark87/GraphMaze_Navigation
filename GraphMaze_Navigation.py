@@ -100,7 +100,7 @@ COLOR_PEACH = [0.914, 0.506, 0.090] # peach        -- straight-line trials
 # -- Ready slide text --------------------------------------------------------
 SLIDE_READY_BODY = (
     "You will now begin the main task. \n\n"
-    "The task is split into 4 runs of 40 trials each, covering the two "
+    "The task is split into 4 runs, covering the two "
     "environments you have learned.\n\n"
     "You will have 10 seconds to respond to each trial. "
     "You will not be given feedback on your performance.\n\n"
@@ -164,7 +164,7 @@ cue_image = visual.ImageStim(
 cue_label_stim = visual.TextStim(win=win, name='cue_label_stim',
     text='', font='Arial',
     pos=(0, -0.02), height=0.042, wrapWidth=0.5, ori=0,
-    color='black', colorSpace='rgb', opacity=1, depth=-2.0)
+    color='purple', colorSpace='rgb', opacity=1, depth=-2.0)
 
 left_image = visual.ImageStim(
     win=win, name='left_image',
@@ -177,7 +177,7 @@ left_image = visual.ImageStim(
 left_label_stim = visual.TextStim(win=win, name='left_label_stim',
     text='', font='Arial',
     pos=(-0.22, -0.36), height=0.042, wrapWidth=0.35, ori=0,
-    color='black', colorSpace='rgb', opacity=1, depth=-4.0)
+    color='purple', colorSpace='rgb', opacity=1, depth=-4.0)
 
 right_image = visual.ImageStim(
     win=win, name='right_image',
@@ -190,7 +190,7 @@ right_image = visual.ImageStim(
 right_label_stim = visual.TextStim(win=win, name='right_label_stim',
     text='', font='Arial',
     pos=(0.22, -0.36), height=0.042, wrapWidth=0.35, ori=0,
-    color='black', colorSpace='rgb', opacity=1, depth=-6.0)
+    color='purple', colorSpace='rgb', opacity=1, depth=-6.0)
 
 trial_resp = keyboard.Keyboard()
 
@@ -405,7 +405,7 @@ def run_trial(trialData):
     """
     Run one main trial (no feedback). Returns (keys, rt, corr).
     Background: blue for route, peach for line.
-    trial_type_label shows 'path' or 'straight-line' centered between images.
+    trial_type_label shows 'Path' or 'Straight-line' centered between images.
     Key map: 1 = left, 2 = right. 10-second response window.
     """
     trial_type = trialData['trial_type']
@@ -417,7 +417,7 @@ def run_trial(trialData):
     cue_label_stim.setText(trialData['cueLabel'])
     left_label_stim.setText(trialData['leftLabel'])
     right_label_stim.setText(trialData['rightLabel'])
-    trial_type_label.setText('path' if trial_type == 'route' else 'straight-line')
+    trial_type_label.setText('Path' if trial_type == 'route' else 'Straight-line')
 
     trial_resp.keys = []
     trial_resp.rt = []

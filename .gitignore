@@ -21,3 +21,7 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+__MACOSX/MazeVideos_Cleaned/._DSPMaze_LapWalkthrough_Cleaned.mov
+__MACOSX/MazeVideos_Cleaned/._GraphMaze_LapWalkthrough_Cleaned.mov
+MazeVideos_Cleaned/DSPMaze_LapWalkthrough_Cleaned.mov
+MazeVideos_Cleaned/GraphMaze_LapWalkthrough_Cleaned.mov
